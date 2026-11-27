@@ -24,6 +24,10 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 
 
 Simulation Results :
+<img width="1917" height="917" alt="Screenshot 2026-11-27 092025" src="https://github.com/user-attachments/assets/5206ed55-eea5-4705-b365-4d7b9c4d115f" />
+<img width="1917" height="965" alt="Screenshot 2026-11-27 092044" src="https://github.com/user-attachments/assets/1819c557-8e54-4ba3-af88-71e20ccb4771" />
+<img width="1917" height="981" alt="Screenshot 2026-11-27 092101" src="https://github.com/user-attachments/assets/fedf5750-d197-48e6-94a8-269c36b30e3f" />
+<img width="1913" height="927" alt="Screenshot 2026-11-27 092117" src="https://github.com/user-attachments/assets/72adcecd-42d1-43db-9cdf-0bebb825db6e" />
 
 
 
